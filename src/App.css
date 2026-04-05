@@ -1,0 +1,33 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.not-found {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.not-found span {
+  font-size: 4rem;
+}
+
+.not-found h1 {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #4caf50;
+  margin: 0;
+  line-height: 1;
+}
+
+.not-found p {
+  color: #888;
+  font-size: 1.05rem;
+}
